@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Build / Cache
+.cache/
+node_modules/
+dist/
+build/
+
+# Local development
+*.bak
+*.tmp
